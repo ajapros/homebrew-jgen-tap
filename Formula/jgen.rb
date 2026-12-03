@@ -1,12 +1,12 @@
-# Generated with JReleaser 1.27.0 at 2026-11-26T19:02:28.912894533Z
+# Generated with JReleaser 1.27.0 at 2026-12-03T13:47:06.836870089Z
 # Custom JGen formula: JReleaser's java-binary template plus the man page and shell completions.
 
 class Jgen < Formula
   desc "Blueprint-driven code generator for Chenile, and for anything else that is text"
   homepage "https://jgen.chenile.org"
-  url "https://github.com/rajakolluru/chenile-gen/releases/download/2.5.2/jgen-2.5.2.zip"
-  version "2.5.2"
-  sha256 "ac752944637d8dd97bb35e48340d68157af4ba2bb11e9248b7d469cbbe16cd77"
+  url "https://github.com/rajakolluru/chenile-gen/releases/download/2.5.3/jgen-2.5.3.zip"
+  version "2.5.3"
+  sha256 "4f3d24b6069d53da7458017cde3667b343d192d33048a31f878cc5b750dabfce"
   license "MIT"
 
   depends_on "openjdk@25"
@@ -22,6 +22,6 @@ class Jgen < Formula
 
   test do
     output = shell_output("#{bin}/jgen --version")
-    assert_match "2.5.2", output
+    assert_match "2.5.3", output
   end
 end
